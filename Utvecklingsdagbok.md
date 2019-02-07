@@ -1,7 +1,7 @@
 2019-02-07
 
 Vad har jag gjort:
-Jag har skapat ett loginsystem som inte är helt funktionellt än. Har även skapat en tom database.
+Skissade min sidas gränssnitt. Jag har skapat ett loginsystem som inte är helt funktionellt än. Har även skapat en tom database.
 
 Problem:
 Jag hade en tom index-sida som jag var tvungen att lägga en länk på. Var inte helt säker på hur man gjorde en dropdown selection.
