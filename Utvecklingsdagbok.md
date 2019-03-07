@@ -22,3 +22,9 @@ Problem: Jag visste inte hur man skulle göra inläggsfunktionen, om värdena sk
 
 Nästa gång: Göra klart inläggsidan och få dem att printas på MainPage. Sedan försöka göra så att det går att redigera sina inlägg samt att de ska synas på sin profilsida.
 
+2019-03-07
+Vad har jag gjort: Jag gjorde klart så att man kunde göra inlägg och så att de syntes på profilen.
+
+Problem: Visste inte hur jag skulle överföra mina variabler med inläggen till min profilsida, men det löste sig. Hade även en bugg där när jag gjorde ett nilägg så skapades det 3 stycken.
+
+Nästa gång: Göra en main sida där allas inlägg syns, samt Bcrypt, och göra klart det ni säger att man vill ha.
