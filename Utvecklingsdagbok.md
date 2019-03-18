@@ -28,3 +28,10 @@ Vad har jag gjort: Jag gjorde klart så att man kunde göra inlägg och så att 
 Problem: Visste inte hur jag skulle överföra mina variabler med inläggen till min profilsida, men det löste sig. Hade även en bugg där när jag gjorde ett nilägg så skapades det 3 stycken.
 
 Nästa gång: Göra en main sida där allas inlägg syns, samt Bcrypt, och göra klart det ni säger att man vill ha.
+
+2019-03-18
+Vad har jag gjort: fixat så att lösenorden blir krypterade med Bcryp. Anpassat inloggsystemet så det fungerade med de nya lösenorden. Gjorde en main sida där man kunde se allas inlägg.
+
+Problem: Hade lite svårt att anpassa inlogget för jag visste inte exakt hur jag skulle skriva vilkoret, men det var något som tog endast 5 min.
+
+Nästa gång: inget nu e de klart
